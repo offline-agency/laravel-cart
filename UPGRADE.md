@@ -1,16 +1,19 @@
 # Upgrading Laravel Cart
 
-## From 4.1.0 to the next release (unreleased)
+## From 4.2.0 to 4.2.1
 
 - Product lookup now matches row hashing: `42` and `"42"` match, but `"042"`,
   `"42-blue"` and other distinct string keys do not alias. Replace loose numeric
   lookups with the actual stored product key; no row or schema migration is needed.
   [Identity contract and zero-ID policy](docs/v4/product-identity.md).
 
+## From 4.1.0 to released 4.2.0
+
+Released 19 October 2026 through PR #51.
+
 - payableTaxBreakdown() is additive: legacy subtotal/vat/vatBreakdown remain before
   cart coupons. Read [allocation domains and residual rules](docs/v4/post-discount-tax.md).
 - Use the [capability map](docs/v4/capabilities.md) and [tested recipe service](docs/v4/recipes/index.md).
-- These additions are not in the 4.1.0 tag. No next version is allocated.
 
 ## From 4.0.x to released 4.1.0
 
@@ -35,7 +38,7 @@ This guide covers the breaking changes and new features of `offline-agency/larav
 
 | Requirement | v3 (3.x) | v4 (4.x) |
 |-------------|----------|----------|
-| PHP         | >= 8.4 (`^8.4`) | 8.4 or 8.5 (`~8.4.0 \|\| ~8.5.0`) |
+| PHP         | >= 8.4 (`^8.4`) | 8.4, 8.5 or 8.6 (`~8.4.0 \|\| ~8.5.0 \|\| ~8.6.0`) |
 | Laravel     | 10, 11, 12, 13 | 12 (12.69.2+), 13 (13.32+) |
 
 - The `illuminate/*` floors (`^12.69.2 || ^13.32`) are the lowest versions tested in CI.
@@ -675,7 +678,7 @@ php artisan vendor:publish --provider="OfflineAgency\LaravelCart\CartServiceProv
 
 ## Upgrade Checklist
 
-1. Make sure you run PHP 8.4 or 8.5 and Laravel 12.69.2+ or 13.32+.
+1. Make sure you run PHP 8.4, 8.5 or 8.6 and Laravel 12.69.2+ or 13.32+.
 2. Require `"offline-agency/laravel-cart": "^4.0"` and run `composer update offline-agency/laravel-cart`.
 3. Publish and review the config: `php artisan vendor:publish --provider="OfflineAgency\LaravelCart\CartServiceProvider" --tag=config`.
 4. If you use fiscal codes, switch from `Buyable` to `FiscalBuyable` + the `HasFiscalCodes` trait.

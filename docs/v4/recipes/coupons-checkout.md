@@ -1,6 +1,6 @@
 # Server coupon validation and checkout revalidation
 
-Unreleased executable recipe: [CheckoutValidation.php](../../../examples/CheckoutValidation.php).
+Executable recipe released in 4.2.1: [CheckoutValidation.php](../../../examples/CheckoutValidation.php).
 Copy it into your application support namespace and inject Cart plus two server-side
 resolvers. The catalog resolver receives a stored CartItem and returns current
 `net`, `vat`, `gross` and integer `available` stock for its authorized product/variant.

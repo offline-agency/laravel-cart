@@ -1,13 +1,13 @@
-# Adoption recipes (unreleased source)
+# Adoption recipes
 
-These recipes target the current development checkout based on released 4.1.0.
-The new recipe sources and allocation API are unreleased additions. See the
+These recipes were released in 4.2.0 together with the allocation API, except where
+marked otherwise. See the
 [capability map](../capabilities.md) before selecting a released package version.
 
 - [Variants, wishlist and models](variants-wishlist.md)
 - [Livewire component](livewire.md)
 - [Inertia with Vue](inertia-vue.md)
-- [Server coupon / checkout validation](coupons-checkout.md)
+- [Server coupon / checkout validation](coupons-checkout.md) (4.2.1)
 - [Authenticated API/mobile](api-mobile.md)
 - [Redis-backed Laravel sessions](redis-sessions.md)
 

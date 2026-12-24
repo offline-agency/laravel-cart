@@ -46,7 +46,7 @@ class CartMigrateDriverCommand extends Command
 
         $this->renderMigrateHeader($from, $to);
 
-        if ($from === 'database' && $to === 'session') {
+        if ($from === 'database') {
             $this->renderUnsupported(__('laravel-cart::cart.command_migrate_no_db_to_session'));
 
             return self::FAILURE;

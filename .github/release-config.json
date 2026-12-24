@@ -19,5 +19,7 @@
       "reason": "v4.0.0 activation release (breaking changes listed in the PR body)"
     }
   },
-  "ciWaivers": {}
+  "ciWaivers": {
+    "5f431bf707fac9c45bdcca6ef59f46814779a582": "PR #52: PHPStan 2.4.1 reports errors in code that predates the PR, so CI can never pass on this commit. Fixed in PR #53, whose CI runs the same tests."
+  }
 }
