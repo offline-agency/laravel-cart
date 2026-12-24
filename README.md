@@ -25,7 +25,7 @@ Composer enforces the exact requirements; PHP prereleases and Laravel 10/11 are 
 | Version | PHP | Laravel (`illuminate/*`) |
 |---|---|---|
 | 4.3.0 | `~8.4.0 \|\| ~8.5.0 \|\| ~8.6.0` | `^12.69.2 \|\| ^13.32` (Laravel 12 not tested on PHP 8.6) |
-| 4.0.0 to 4.2.0 | `~8.4.0 \|\| ~8.5.0` | `^12.69.2 \|\| ^13.32` |
+| 4.0.0 to 4.2.1 | `~8.4.0 \|\| ~8.5.0` | `^12.69.2 \|\| ^13.32` |
 | 3.x (3.2.0) | `^8.4` | `^10.0 \|\| ^11.0 \|\| ^12.0 \|\| ^13.0` |
 | 2.x (2.0.2) | `>=7.3` | `^5.8 \|\| ^6.0` |
 | 1.x (1.0.4) | `>=7.3` | `^5.8 \|\| ^6.0` |
@@ -64,10 +64,10 @@ legacy saved snapshots remain a separate mechanism.
 | --- | --- | --- |
 | VAT, coupons and session/database persistence | 4.1.0 | [Quick start](examples/quick-start.php), [mutation regressions](tests/Regression/MutationCorrectnessTest.php) |
 | Trusted login transfer and database concurrency | 4.1.0, transfer opt-in | [Login](tests/Feature/GuestTransferTest.php), [independent processes](tests/Regression/ServerConcurrencyTest.php) |
-| String product keys, variants and wishlist | Recipe in 4.2.0; lookup fix unreleased | [Identity tests](tests/Regression/ProductIdentityTest.php), [recipe](docs/v4/recipes/variants-wishlist.md) |
+| String product keys, variants and wishlist | Recipe in 4.2.0; lookup fix in 4.2.1 | [Identity tests](tests/Regression/ProductIdentityTest.php), [recipe](docs/v4/recipes/variants-wishlist.md) |
 | Post-cart-discount VAT allocation | 4.2.0, additive | [Executed allocation](examples/payable-tax.php), [mixed-rate tests](tests/Feature/PayableTaxBreakdownTest.php) |
-| Livewire, Inertia and authenticated API integration | Recipes in 4.2.0; ownership test unreleased | [Shared server service](examples/CartActions.php), [stateless ownership test](tests/Feature/StatelessApiOwnershipTest.php); UI fragments illustrative |
-| Customer coupon and checkout revalidation | Recipe unreleased | [Executed server policy](examples/CheckoutValidation.php), [recipe](docs/v4/recipes/coupons-checkout.md); no redemption ledger |
+| Livewire, Inertia and authenticated API integration | Recipes in 4.2.0; ownership test in 4.2.1 | [Shared server service](examples/CartActions.php), [stateless ownership test](tests/Feature/StatelessApiOwnershipTest.php); UI fragments illustrative |
+| Customer coupon and checkout revalidation | Recipe in 4.2.1 | [Executed server policy](examples/CheckoutValidation.php), [recipe](docs/v4/recipes/coupons-checkout.md); no redemption ledger |
 
 [Redis sessions](docs/v4/recipes/redis-sessions.md) use Laravel session storage;
 a dedicated Redis cart driver and an exact currency-aware Money API remain

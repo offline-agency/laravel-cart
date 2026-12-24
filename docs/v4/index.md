@@ -16,5 +16,5 @@ shipping or a redemption ledger. No production adoption or comparative performan
 - [Read-path measurements](performance.md), [Redis design proposal](../proposals/redis-cart-storage.md), [Money design proposal](../proposals/exact-money.md)
 - [Agent integration](agents.md), [dated alternatives](alternatives.md)
 
-PHP 8.6 support ships in 4.3.0; 4.0.0 to 4.2.0 support PHP 8.4 and 8.5.
+PHP 8.6 support ships in 4.3.0; 4.0.0 to 4.2.1 support PHP 8.4 and 8.5.
 See the capability map for per-feature availability. Public website deployment is pending.

@@ -10,9 +10,9 @@
 - QA: PHPStan `phpVersion` now spans PHP 8.4 to 8.6.
 - Docs: document PHP 8.6 support, correct release availability for 4.2.0, add a versioned documentation index and a README compatibility table.
 
-## [Unreleased]
+## [4.2.1]
 
-Merged through PR #52; not in the 4.2.0 tag.
+Released through PR #52.
 
 - Fix product lookups and Buyable comparison to use exact string identity, matching row hashing; integer 42 and string "42" still match, "042" remains distinct.
 - Add executable server coupon/checkout validation, stateless owner-isolation proof and a reproducible read-path harness.

@@ -18,9 +18,9 @@ Cart::total(); // 48.80
 @endverbatim
 
 Product lookup uses exact string identity: 42 and "42" match, "042" stays distinct
-(unreleased fix). Use rowId to select an option variant.
+(fixed in 4.2.1). Use rowId to select an option variant.
 Item coupons apply once per row. Price updates change base amounts and reapply
-retained coupons. Unreleased payableTaxBreakdown() provides an explicit post-discount allocation;
+retained coupons. payableTaxBreakdown() (4.2.0) provides an explicit post-discount allocation;
 legacy vatBreakdown() remains before cart coupons. Check docs/v4/capabilities.md
 for release availability.
 usageLimit is metadata. Revalidate catalog prices/availability and authorize owners

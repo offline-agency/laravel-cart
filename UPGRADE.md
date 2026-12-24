@@ -1,6 +1,6 @@
 # Upgrading Laravel Cart
 
-## From 4.2.0 to the next release (unreleased)
+## From 4.2.0 to 4.2.1
 
 - Product lookup now matches row hashing: `42` and `"42"` match, but `"042"`,
   `"42-blue"` and other distinct string keys do not alias. Replace loose numeric

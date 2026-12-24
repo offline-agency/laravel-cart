@@ -1,4 +1,4 @@
-# Product identity (unreleased lookup fix)
+# Product identity (lookup fix in 4.2.1)
 
 Product keys and authenticated owner keys are separate contracts. Product IDs are
 `int|string`. Canonical identity is **exact string conversion**, the same input
