@@ -1,7 +1,6 @@
 # Installation
 
-Development documentation: see the [capability map](capabilities.md) for released
-features and unreleased additions.
+See the [capability map](capabilities.md) for the release that introduced each feature.
 
 Requirements: PHP `~8.4.0 || ~8.5.0 || ~8.6.0`, BCMath (`ext-bcmath`), and the declared
 Illuminate components `^12.69.2 || ^13.32`. PHP 8.3 is excluded by package policy,

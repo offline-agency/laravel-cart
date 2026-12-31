@@ -1,7 +1,6 @@
 # Storage and mutation guarantees
 
-Development documentation: see the [capability map](capabilities.md) for released
-features and unreleased additions.
+See the [capability map](capabilities.md) for the release that introduced each feature.
 
 Session carts live under session keys. Database live carts use normalized `carts`
 and `cart_items`, keyed by owner plus instance; guests use `session_id`, users the

@@ -16,5 +16,13 @@ shipping or a redemption ledger. No production adoption or comparative performan
 - [Read-path measurements](performance.md), [Redis design proposal](../proposals/redis-cart-storage.md), [Money design proposal](../proposals/exact-money.md)
 - [Agent integration](agents.md), [dated alternatives](alternatives.md)
 
-PHP 8.6 support ships in 4.3.0; 4.0.0 to 4.2.1 support PHP 8.4 and 8.5.
-See the capability map for per-feature availability. Public website deployment is pending.
+## What changed across 4.x
+
+- **4.3.0:** PHP 8.6 support, tested with Laravel 13 only; 4.0.0 to 4.2.1 support PHP 8.4 and 8.5.
+- **4.2.1:** product lookups match the [exact string ID](product-identity.md), so `042` no longer finds product 42.
+- **4.2.0:** read-only [payableTaxBreakdown()](post-discount-tax.md) allocates cart-coupon discounts per row and VAT rate.
+- **4.1.0:** [atomic live mutations](storage.md), repricing that keeps and reapplies item coupons, and opt-in [guest cart transfer](authentication.md).
+
+Do not assume these guarantees on earlier releases; see the [capability map](capabilities.md).
+Public amounts remain floats, legacy VAT methods are still calculated before cart coupons,
+and the tax allocation is not a fiscal certification.
