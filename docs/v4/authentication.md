@@ -1,7 +1,6 @@
 # Authentication and guest transfer
 
-Development documentation: see the [capability map](capabilities.md) for released
-features and unreleased additions.
+See the [capability map](capabilities.md) for the release that introduced each feature.
 
 Legacy CartMergeMiddleware restores the saved `cart` snapshot; its defaults remain
 unchanged. Live database guest transfer is a separate, disabled-by-default feature.

@@ -1,5 +1,11 @@
 # Changelog
 
+## [4.3.1]
+
+- Docs: remove labels that still described released features as unreleased or in development.
+- Docs: correct `sync()`: rows are matched by product ID and options, not by product ID alone.
+- Docs: summarize the changes across 4.x in the v4 index.
+
 ## [4.3.0]
 
 - Support PHP 8.6 (`~8.4.0 || ~8.5.0 || ~8.6.0`), tested on PHP 8.6 with Laravel 13.

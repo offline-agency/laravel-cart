@@ -1,9 +1,7 @@
 # Capability and availability map
 
-Verified 24 November 2026 against tag **4.2.0** (merged PR #51 at `e24c589`);
-PHP 8.6 support is published as **4.3.0** when its pull request is merged. **Unreleased means not available from a
-stable Composer release yet.** Earlier API presence is not a claim of current
-PHP/Laravel support on an old package line.
+Each row names the release that introduced the capability. Earlier API presence is not
+a claim of current PHP/Laravel support on an old package line.
 
 | Use case | Availability | Maintained example/reference | Executed evidence / limit |
 | --- | --- | --- | --- |

@@ -1,7 +1,6 @@
 # Usage
 
-Development documentation: see the [capability map](capabilities.md) for released
-features and unreleased additions.
+See the [capability map](capabilities.md) for the release that introduced each feature.
 
 Use trusted server catalog data for amounts. Authorize the current owner and
 revalidate catalog prices, tax eligibility and availability before checkout.

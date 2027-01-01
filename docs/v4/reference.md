@@ -1,16 +1,10 @@
 # Full API reference
 
-Development documentation: see the [capability map](capabilities.md) for released
-features and unreleased additions.
+See the [capability map](capabilities.md) for the release that introduced each feature.
 
 This is the expanded v4 reference retained from the README. For updated guarantees,
 read [money and tax](money-and-tax.md), [storage](storage.md), and
 [authentication](authentication.md). The runnable [usage example](usage.md) is canonical.
-
-# Laravel Cart
-
-
----
 
 ## Overview
 
@@ -304,7 +298,7 @@ Cart::sync([
 ]);
 ```
 
-Rows whose id is not in the list are removed, existing ids get the new quantity, and new ids are added.
+Sync identifies rows by product ID **and options**, not by product ID alone. Matching rows get the new quantity and keep their existing prices, rows missing from the list are removed, and new rows are added. Supplying an ID without its previous options replaces that variant. Two entries with the same ID and options throw `InvalidArgumentException`.
 
 ---
 
